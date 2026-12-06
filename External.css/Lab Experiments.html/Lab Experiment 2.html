@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment Management</title>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>City Care Hospital</h1>
+        <p>Your Health, Our Priority</p>
+
+        <!-- Navigation -->
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a> |
+            <a href="#services">Services</a> |
+            <a href="#doctors">Doctors</a> |
+            <a href="#appointment">Book Appointment</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <section id="home">
+            <h2>Welcome to City Care Hospital</h2>
+            <p>
+                We provide quality healthcare services
+                with experienced doctors and modern facilities.
+            </p>
+        </section>
+
+        <!-- Hospital Services -->
+        <section id="services">
+            <h2>Our Services</h2>
+
+            <article>
+                <h3>Cardiology</h3>
+                <p>Expert heart care and treatment.</p>
+            </article>
+
+            <article>
+                <h3>Neurology</h3>
+                <p>Advanced treatment for neurological disorders.</p>
+            </article>
+
+            <article>
+                <h3>Orthopedics</h3>
+                <p>Bone and joint care services.</p>
+            </article>
+        </section>
+
+        <!-- Doctor Information -->
+        <section id="doctors">
+            <h2>Our Doctors</h2>
+
+            <article>
+                <h3>Dr. Ravi Kumar</h3>
+                <p>Cardiologist</p>
+            </article>
+
+            <article>
+                <h3>Dr. Priya Sharma</h3>
+                <p>Neurologist</p>
+            </article>
+        </section>
+
+        <!-- Additional Information -->
+        <aside>
+            <h2>Emergency Services</h2>
+            <p>Emergency care available 24/7.</p>
+        </aside>
+
+        <!-- Appointment Form -->
+        <section id="appointment">
+            <h2>Book a Patient Appointment</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Patient Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name"
+                       required minlength="3">
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email"
+                       required>
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="10-digit mobile number"
+                       pattern="[0-9]{10}"
+                       required>
+                <br><br>
+
+                <label for="date">Appointment Date:</label>
+                <input type="date" id="date" name="date"
+                       required>
+                <br><br>
+
+                <label for="department">Select Department:</label>
+                <select id="department" name="department" required>
+                    <option value="">Choose Department</option>
+                    <option value="cardiology">Cardiology</option>
+                    <option value="neurology">Neurology</option>
+                    <option value="orthopedics">Orthopedics</option>
+                </select>
+                <br><br>
+
+                <label for="message">Additional Message:</label>
+                <textarea id="message" name="message"
+                          rows="4"
+                          placeholder="Enter your message"></textarea>
+                <br><br>
+
+                <button type="submit">Book Appointment</button>
+                <button type="reset">Reset</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 City Care Hospital. All rights reserved.</p>
+        <p>Contact: citycare@example.com</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    font-size: 14px;
+}
+header{
+    background-color: olivedrab; 
+    text-align: center;
+    padding: 20px;
+}
+header h1{
+    margin: 0;
+    font-size: 20px;
+}
+nav{
+    background-color:burlywood;
+    text-align: center;
+    padding: 20px;
+}
+nav a{
+    margin: 0 10px;
+    background-color: lightpink;
+    text-decoration: underline;
+    font-size: 12px;
+}
+main{
+    padding: 15px;
+
+}
+section{
+    background-color: khaki;
+    padding: 15px;
+    margin-bottom: 5px;
+
+}
+article{
+    background-color: khaki;
+    padding: 15px;
+    margin-bottom: 5px;
+}
+aside{
+    background-color:khaki;
+    padding: 15px;
+    margin-bottom: 5px;
+}
+h2{
+    font-size: 12px;
+    margin-top: 0;
+
+}
+p{
+    font-size: 12px;
+}
+footer{
+    background-color: beige;
+    text-align: center;
+    padding: 10px;
+    color: blue;
+}
